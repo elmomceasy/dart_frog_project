@@ -8,6 +8,7 @@ environment:
 
 dependencies:
   dart_frog: ^1.1.0
+  excel: ^4.0.6
   mysql1: ^0.19.2
 
 dev_dependencies:
